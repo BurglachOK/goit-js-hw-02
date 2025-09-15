@@ -2,7 +2,7 @@
 console.log("-----3rd task-----");
 function checkForSpam(message) {
     const reMessage = message.toLowerCase();
-    if (reMessage.includes("spam") || message.includes("sale")) {
+    if (reMessage.includes("spam") || reMessage.includes("sale")) {
         return true;
     }
     else {
